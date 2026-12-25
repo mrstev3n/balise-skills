@@ -1,5 +1,9 @@
 # Motion
 
+## Verify simultaneous exposure
+
+For each required element write its first fully readable frame and the first frame at which it is obstructed. The common interval starts at the latest arrival and ends at the earliest obstruction. Subtract those frame numbers once and divide by the frame rate. Check that the result cannot exceed any individual exposure. For example, arrivals at 239 and 266 with obstruction at 279 give 279 minus 266 = 13 frames, or 0.52 seconds at 25 fps. If the earliest obstruction is at or before the latest arrival, common exposure is zero. Report the common duration consistently. Frame boundaries and actual readability remain assumptions until playback.
+
 ## Read the sequence as a whole
 
 For general creation or revision, map the opening, changes of focus and final hold across the full sequence. Check repeated entrances, cuts and overlays against the message at each beat. Address competing motion, framing and reading time together while protecting intentional refrains. Compare the same passage at the same playback speed. A timing-only request leaves the supplied wording intact.
