@@ -1,5 +1,9 @@
 # Graphic composition
 
+## Review the whole composition
+
+For a broad revision, inspect the silhouette at reduced size, then read the full piece at its intended scale. Trace the eye from the main subject through supporting information to the response expected of the reader. Check whether repeated frames, labels or image crops obscure that order across the series. Resolve conflicts in scale, placement and wording together. Keep expressive density or deliberate repetition when it makes the piece recognizable and legible.
+
 ## Set the reading distance
 
 Establish the format and encounter. A passerby sees a street poster briefly. Someone comparing dates may stop and scan it. A phone preview may show only its center. Decide what must register in each view. Start with the real title, the image at its actual crop and the hardest required credit.

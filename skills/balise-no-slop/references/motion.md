@@ -1,5 +1,9 @@
 # Motion
 
+## Read the sequence as a whole
+
+For general creation or revision, map the opening, changes of focus and final hold across the full sequence. Check repeated entrances, cuts and overlays against the message at each beat. Address competing motion, framing and reading time together while protecting intentional refrains. Compare the same passage at the same playback speed. A timing-only request leaves the supplied wording intact.
+
 ## Give each change a reason
 
 Watch once at normal speed before scrubbing. Describe what the viewer should understand at each cut. Map the incoming cue, the point of attention, the usable hold and the handoff to the next shot. In a storyboard, plan those moments and mark timing as provisional.
