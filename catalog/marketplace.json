@@ -5,8 +5,8 @@
     "id": "balise",
     "name": "Balise Skills",
     "description": "Un catalogue francophone et multidomaine de skills portables.",
-    "release": "0.8.0",
-    "updatedAt": "2026-08-19"
+    "release": "0.9.0",
+    "updatedAt": "2026-12-25"
   },
   "categories": [
     {
@@ -568,6 +568,57 @@
           { "harness": "claude-code", "method": "skills@1.5.9 copy", "date": "2026-08-03" },
           { "harness": "codex", "method": "skills@1.5.9 copy", "date": "2026-08-03" },
           { "harness": "cursor", "method": "skills@1.5.9 copy", "date": "2026-08-03" }
+        ],
+        "runtimeTested": []
+      }
+    },
+    {
+      "id": "balise-no-slop",
+      "version": "0.1.0",
+      "updatedAt": "2026-12-25",
+      "path": "skills/balise-no-slop",
+      "summary": "Prevent and correct generic layouts, unsupported claims, missing guidance and repetitive animation in interfaces, posters and motion graphics.",
+      "category": "design",
+      "tags": [
+        "visual-design",
+        "interface-copy",
+        "interface-states",
+        "motion-graphics",
+        "content-design"
+      ],
+      "license": "Apache-2.0",
+      "editions": [
+        {
+          "id": "agent-skills",
+          "path": "skills/balise-no-slop",
+          "targets": [
+            "claude-code",
+            "codex",
+            "cursor"
+          ]
+        }
+      ],
+      "compatibility": {
+        "format": "agent-skills",
+        "adapters": [
+          "codex-openai"
+        ],
+        "installTested": [
+          {
+            "harness": "claude-code",
+            "method": "skills@1.5.9 copy",
+            "date": "2026-12-25"
+          },
+          {
+            "harness": "codex",
+            "method": "skills@1.5.9 copy",
+            "date": "2026-12-25"
+          },
+          {
+            "harness": "cursor",
+            "method": "skills@1.5.9 copy",
+            "date": "2026-12-25"
+          }
         ],
         "runtimeTested": []
       }
