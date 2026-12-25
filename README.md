@@ -138,7 +138,7 @@ npx skills add mrstev3n/balise-skills --skill balise-content-test
 
 [![Agent Skills](assets/badges/agent-skills.svg)](skills/balise-no-slop) [![Figma Agent](assets/badges/figma-agent.svg)](figma-skills/balise-no-slop/SKILL.md) [![Figma Make](assets/badges/figma-make.svg)](figma-skills/balise-no-slop/SKILL.md)
 
-<sub>Version 0.3.0 · Mise à jour le 25 décembre 2026</sub>
+<sub>Version 0.4.0 · Mise à jour le 25 décembre 2026</sub>
 
 Rédigez, corrigez ou relisez vos textes en français et en anglais en préservant votre voix, les faits et les citations. Sur une interface, une affiche ou une animation, le skill aide à clarifier les commandes, à alléger la composition et à ajuster le temps de lecture.
 
