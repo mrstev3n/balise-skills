@@ -1,6 +1,6 @@
 ---
 name: balise-no-slop
-description: Draft, edit or audit prose in French and English, including quick grammar fixes, agreement, exact quotations, emails, articles and store copy. Also review or design interfaces, posters, storyboards and film timing. Preserve voice and visual identity. Keep audits read-only.
+description: Draft, edit or audit prose in French and English, including quick grammar fixes, agreement, exact quotations, emails, articles and store copy. Also review or design interfaces, landing pages, section hierarchy, web typography, posters, storyboards and film timing. Preserve voice and visual identity. Keep audits read-only.
 ---
 
 # Balise No Slop
@@ -11,10 +11,37 @@ Choose by the requested decision, regardless of the input format. Read only the 
 
 - **Motion**: open [Motion](references/motion.md) for film, animation, storyboards, transitions, pauses, caption exposure or reading time. A written brief, a transcript and on-screen words are inputs. For timing alone, use this one guide and continue at Visual work. Measure common exposure from the latest arrival to the earliest obstruction. State what playback must confirm.
 - **Still image**: open [Graphic composition](references/graphics.md) for poster hierarchy, reading distance, composition or layout, including descriptions of an affiche or flyer.
-- **Interaction**: open [Interface](references/interface.md) for controls, states or navigation. Distinguish missing feedback from optional features.
+- **Web and interface**: open [Interface](references/interface.md) for landing pages, web typography, section order, heading treatments and page composition even without controls or interaction. Also use it for controls, states or navigation. Distinguish missing feedback from optional features.
 - **Language**: open [Writing](references/writing.md) for drafting, revising or auditing the wording itself. For prose alone, stop before Visual work.
 
 Combine guides only for distinct requested decisions. For example, evaluating a title card's duration uses Motion alone. Evaluating its duration and rewriting its title uses Motion and Writing. Rewriting a subtitle without reviewing its timing uses Writing alone. Skip ordinary answers and unrelated technical tasks.
+
+For landing pages, distinguish a real task from a marketing story. Never invent a sequence of any length. Remove an unsupported journey section as a whole, even without numbers. Use one typographic treatment per heading unless a specific exception was approved. Keep explicit demo boundaries, warnings and conditions visible. In audits, report issues without editing.
+
+## Typography and iconography at kickoff and delivery
+
+For visual work, check type and icons together at the outset. Preserve approved choices. If open, ask once about preferences or permission to recommend. Compare real alternatives from available catalogs or primary sources. Justify the recommendation and tradeoffs with the actual headline, body, mobile width, accents, numerals and representative symbols at their intended sizes. Check glyph and symbol coverage, meaning, optical consistency, alignment, stroke and licensing. Use the selected library for ordinary icons. Draw a custom icon only for a demonstrated gap. Do not add icons merely to complete this check.
+
+Before delivery, repeat the check on the rendered output, including wrapping, fallbacks and symbol clarity at the smallest size. Separate verified results from provisional choices and unavailable checks. In an audit, report findings only.
+
+## Make two decisions for every section
+
+1. What unique value would disappear if the section were removed? Check facts, decisions, safety, orientation, identity and real dependencies. If nothing is lost, remove it. Move any isolated essential detail before removing an otherwise empty block.
+2. If the content matters, does its current form serve the decision? Keep an effective treatment. Merge or move misplaced content. Redesign the section completely when its structure misrepresents the task. Preserve the useful substance and existing paths. In an audit, report these decisions without applying them.
+
+For a redesign, seek real precedents by need and constraint. Start with supplied references or use available research tools and appropriate platforms such as Refero, Landingfolio or Pinterest. Use generic queries, never private content. Inspect actual visuals, compare transferable principles and tradeoffs, and retain source links outside the design. Do not copy layouts or assets. If access is missing or direction is uncertain, ask for examples or preferences. Never claim research you could not perform. Continue independent work within scope.
+
+## General creation and correction
+
+When the request covers a whole design, start with the whole artifact in its intended setting. Inspect the first view, then trace the reading or action path through the remaining sections, screens or shots. Identify what must remain recognizable and which working paths, facts and constraints must survive.
+
+On the first pass, compare visual emphasis with the intended priority. Check wording against evidence and follow the task through its outcome. Trace recurring distractions to their shared layout, template or behavior. Address supported issues together in the first deliverable. A copy edit alone leaves a composition problem unresolved. If the arrangement already works, keep it. For new work, make these decisions in the first draft.
+
+Keep a bounded request bounded. A text-only edit leaves layout and behavior intact. A review reports findings without changing the artifact. Never force a visible difference, import a standard layout or invent a feature to demonstrate effort.
+
+For revisions, compare the same viewport, crop or time range in the same state. Verify the original path and an exception where available. Distinguish rendered observations and exercised behavior from source inspection. State what remains unverified.
+
+Before delivery, try to disprove the improvement. Did the main decision become easier to find, or did only the styling change? Did the revision introduce repeated colored strips, filler symbols or a new visual identity? Remove those additions unless they convey verified meaning. Check whether the most constrained view still works. When a check fails, fix the underlying pattern within scope and check again.
 
 ## Before editing prose, even one sentence
 
