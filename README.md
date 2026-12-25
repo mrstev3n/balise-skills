@@ -138,9 +138,9 @@ npx skills add mrstev3n/balise-skills --skill balise-content-test
 
 [![Agent Skills](assets/badges/agent-skills.svg)](skills/balise-no-slop)
 
-<sub>Version 0.1.0 · Mise à jour le 25 décembre 2026</sub>
+<sub>Version 0.2.0 · Mise à jour le 25 décembre 2026</sub>
 
-Repérez et corrigez les automatismes de génération dans une interface, une affiche ou une animation. Le skill aide à retirer les décorations répétitives, à expliquer les commandes ambiguës et à ajuster le temps de lecture sans effacer le parti pris graphique.
+Rédigez, corrigez ou relisez vos textes en français et en anglais en préservant votre voix, les faits et les citations. Sur une interface, une affiche ou une animation, le skill aide à clarifier les commandes, à alléger la composition et à ajuster le temps de lecture.
 
 ```bash
 npx skills add mrstev3n/balise-skills --skill balise-no-slop
@@ -289,7 +289,8 @@ npx skills add mrstev3n/balise-skills \
 ```bash
 npx skills add mrstev3n/balise-skills \
   --skill balise-ux-writing \
-  --skill balise-content-test
+  --skill balise-content-test \
+  --skill balise-no-slop
 ```
 
 ### Collection `design`
