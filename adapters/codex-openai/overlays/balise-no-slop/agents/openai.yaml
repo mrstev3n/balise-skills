@@ -1,0 +1,7 @@
+interface:
+  display_name: "Balise No Slop"
+  short_description: "Prevent generic choices in UI, graphics and motion"
+  default_prompt: "Use $balise-no-slop to refine this work for its audience and medium while preserving its distinctive character."
+
+policy:
+  allow_implicit_invocation: true
