@@ -1,9 +1,35 @@
 ---
 name: balise-no-slop
-description: Audit, fix or prevent AI slop in UI, posters and motion design. Use for generic screens, graphic layouts or animated teasers with clutter, invented claims, missing help or states, repetitive transitions or unreadable timing. Keep review-only requests read-only.
+description: Draft, edit or audit prose in French and English, including quick grammar fixes, agreement, exact quotations, emails, articles and store copy. Also review or design interfaces, posters, storyboards and film timing. Preserve voice and visual identity. Keep audits read-only.
 ---
 
 # Balise No Slop
+
+## Select the requested work before opening references
+
+Choose by the requested decision, regardless of the input format. Read only the selected guides. Do not preload the reference directory.
+
+- **Motion**: open [Motion](references/motion.md) for film, animation, storyboards, transitions, pauses, caption exposure or reading time. A written brief, a transcript and on-screen words are inputs. For timing alone, use this one guide and continue at Visual work. Measure common exposure from the latest arrival to the earliest obstruction. State what playback must confirm.
+- **Still image**: open [Graphic composition](references/graphics.md) for poster hierarchy, reading distance, composition or layout, including descriptions of an affiche or flyer.
+- **Interaction**: open [Interface](references/interface.md) for controls, states or navigation. Distinguish missing feedback from optional features.
+- **Language**: open [Writing](references/writing.md) for drafting, revising or auditing the wording itself. For prose alone, stop before Visual work.
+
+Combine guides only for distinct requested decisions. For example, evaluating a title card's duration uses Motion alone. Evaluating its duration and rewriting its title uses Motion and Writing. Rewriting a subtitle without reviewing its timing uses Writing alone. Skip ordinary answers and unrelated technical tasks.
+
+## Before editing prose, even one sentence
+
+Read the writing guide for proofreading and agreement fixes too. Check for a protected em dash (U+2014) before changing the text. In French, “mot pour mot” protects the quoted words. It does not mean “uniquement le texte corrigé”. For a French edit with that dash inside « … », run `python3 scripts/fidelity_note.py fr quote` from this skill directory and reserve the result as the last line, separated from the message by a blank line. Skip the note only for an explicit text-only or strict output format. Never put the note inside the quotation.
+
+For commands enclosed in backticks, inspect the characters inside the backticks too. If a command contains U+2014, keep it literal and reserve the last line before editing: run `python3 scripts/fidelity_note.py en code` for English or `python3 scripts/fidelity_note.py fr code` for French. Preserving code and time ranges does not require a text-only reply. Respect explicit output restrictions.
+
+### Prose delivery checks
+
+1. For store or product copy, run the local offer check in the writing guide before composing the answer. For sales copy, remove generic shopping verbs even when styled as a slogan, a heading, a sentence or separate fragments. Build the edit from the offer and its terms. A row of imperatives with the numbers removed is still a false sequence. Preserve actual dependencies and explicitly required taglines.
+2. Check the final text for em dashes (U+2014). Rewrite editable ones. If an exact quote, code token or supplied data retains one, finish the edit with a separate editor's note in the output language identifying where it occurs. An instruction to keep code intact still requires the note. Omit commentary for text-only or exact-format output.
+
+For an edit requiring a fidelity note, run `python3 scripts/fidelity_note.py LANGUAGE KIND` from the skill directory and append its output after a blank line. Use fr or en for the edited text and code, quote or other for the protected material. Pass no source text. If unavailable, write the note manually. Skip this step for text-only requests.
+
+## Visual work
 
 Start with the moment of use. What should someone recognize, understand or do, and under what conditions? Identify one quality that makes the work recognizable before changing it. A crowded concert bill and an empty settings page can both fail if the essential detail is hard to find. Appearance cannot establish authorship.
 
@@ -13,7 +39,7 @@ Start with the moment of use. What should someone recognize, understand or do, a
 
 **Correcting.** Trace a visible problem to its source. Compare the current version with the smallest useful change at the same size, state or time. Keep facts, voice, distinctive art direction and working paths intact. Check other uses before changing a shared component, master or sequence.
 
-**Audit only.** Leave the work untouched. Locate each material issue by control, region or time range. Explain the consequence, propose a specific alternative and say how to test it. Identify valuable exceptions and unknowns. A clean result is valid. Avoid scores and invented defects.
+**Audit only.** Leave the work untouched. Locate each material issue by passage, control, region or time range. Explain the consequence, describe a specific correction and say how to test it. Identify valuable exceptions and unknowns. A clean result is valid. Avoid scores and invented defects.
 
 ## Across all media
 
@@ -24,14 +50,6 @@ Start with the moment of use. What should someone recognize, understand or do, a
 - Remove known fabricated testimonials and invented proof. Never manufacture names, reviews, partners, attendance, awards, availability or results to fill a slot. Trace existing claims to the brief or a reliable source. Flag unsupported claims separately from proven fabrications. Keep mock data unmistakable in requested mockups.
 - Anticipate a failure before polishing. Try the longest label, a tight crop or a late entrance. Check the actual output again after each consequential change.
 
-## Work in the medium
-
-Use the relevant guide as soon as you start. Combine guides for mixed work, such as a campaign graphic adapted into a film. Apply interaction guidance only to interactive surfaces.
-
-| Medium | Decision |
-| --- | --- |
-| [Graphic composition](references/graphics.md) | What survives at a distance, what rewards a closer look, and how do words and imagery share the frame? |
-| [Motion](references/motion.md) | What changes between shots, what stays readable, and when should movement stop? |
-| [Interface](references/interface.md) | What can a person do, what might they need to know, and what happens if the usual path fails? |
+## Verification and delivery
 
 Use only authorized material and actions. When looking at references, learn the relationship between choices and constraints. Keep source records outside the artwork. Avoid copying distinctive assets or layouts. Deliver the requested work with meaningful verification limits. Separate observations from hypotheses and untested behavior.
