@@ -5,7 +5,7 @@
     "id": "balise",
     "name": "Balise Skills",
     "description": "Un catalogue francophone et multidomaine de skills portables.",
-    "release": "0.10.0",
+    "release": "0.11.0",
     "updatedAt": "2026-12-25"
   },
   "categories": [
@@ -574,7 +574,7 @@
     },
     {
       "id": "balise-no-slop",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "updatedAt": "2026-12-25",
       "path": "skills/balise-no-slop",
       "summary": "Draft, edit and audit French and English prose while preserving voice and facts. Review interfaces, graphic compositions and motion for clarity and readability.",
@@ -596,6 +596,11 @@
             "codex",
             "cursor"
           ]
+        },
+        {
+          "id": "figma",
+          "path": "figma-skills/balise-no-slop/SKILL.md",
+          "targets": ["figma-agent", "figma-make"]
         }
       ],
       "compatibility": {
