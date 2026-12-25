@@ -134,6 +134,18 @@ Un protocole de test pour confronter les interfaces à des contenus réalistes m
 npx skills add mrstev3n/balise-skills --skill balise-content-test
 ```
 
+### `balise-no-slop`
+
+[![Agent Skills](assets/badges/agent-skills.svg)](skills/balise-no-slop)
+
+<sub>Version 0.1.0 · Mise à jour le 25 décembre 2026</sub>
+
+Repérez et corrigez les automatismes de génération dans une interface, une affiche ou une animation. Le skill aide à retirer les décorations répétitives, à expliquer les commandes ambiguës et à ajuster le temps de lecture sans effacer le parti pris graphique.
+
+```bash
+npx skills add mrstev3n/balise-skills --skill balise-no-slop
+```
+
 ### `balise-affinity`
 
 [![Agent Skills](assets/badges/agent-skills.svg)](skills/balise-affinity)
@@ -290,6 +302,7 @@ npx skills add mrstev3n/balise-skills \
   --skill balise-design-system \
   --skill balise-handoff \
   --skill balise-motion-graphic \
+  --skill balise-no-slop \
   --skill balise-trustworthy-flows \
   --skill balise-ui-states \
   --skill balise-visual-references \
