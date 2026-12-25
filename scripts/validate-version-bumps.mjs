@@ -34,6 +34,15 @@ function isGreater(current, previous) {
     left.slice(0, index).every((part, earlier) => part === right[earlier]));
 }
 
+function validUpdateDate(current, previous, file) {
+  if (current !== previous) return current > previous;
+  const committed = git("diff", "--name-only", "HEAD", "--", file) === "";
+  const day = committed
+    ? git("log", "-1", "--format=%cs", "--", file)
+    : new Date().toISOString().slice(0, 10);
+  return current === day;
+}
+
 function changedSkillIds(files) {
   const ids = new Set();
   const patterns = [
@@ -79,8 +88,8 @@ for (const id of changedSkillIds(changedFiles)) {
   if (!isGreater(skill.version, oldSkill.version)) {
     errors.push(`${id}: la version doit être supérieure à ${oldSkill.version}`);
   }
-  if (skill.updatedAt === oldSkill.updatedAt) {
-    errors.push(`${id}: updatedAt doit changer avec le contenu du skill`);
+  if (!validUpdateDate(skill.updatedAt, oldSkill.updatedAt, "catalog/marketplace.json")) {
+    errors.push(`${id}: date de mise à jour du skill périmée`);
   }
 }
 
@@ -91,8 +100,8 @@ for (const file of changedFiles.filter((file) => /^collections\/[^/]+\.json$/.te
   if (!isGreater(collection.version, oldCollection.version)) {
     errors.push(`${collection.id}: la version de collection doit être supérieure à ${oldCollection.version}`);
   }
-  if (collection.updatedAt === oldCollection.updatedAt) {
-    errors.push(`${collection.id}: updatedAt doit changer avec le manifeste`);
+  if (!validUpdateDate(collection.updatedAt, oldCollection.updatedAt, file)) {
+    errors.push(`${collection.id}: date de mise à jour de la collection périmée`);
   }
 }
 
