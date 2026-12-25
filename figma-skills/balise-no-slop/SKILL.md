@@ -117,6 +117,10 @@ Treat copy as part of the task and the visual system, not as filler for an empty
 - Keep at least one text case that already works unchanged. Record why it stays intact. If before and after are identical, say that the text was intentionally preserved rather than implying that no review occurred.
 - When a source quote or required text contains an em dash, preserve it as a fidelity exception and mark it. Do not mechanically replace it. New or rewritten prose must not introduce U+2014.
 
+## Compare pricing accurately
+
+When prices are presented as steps, assess them as interface choices. Preserve each option, price and restriction. Keep a stated return time exact. Do not turn “return at 18:00” into “before 18:00”, a deadline, a grace period or a time zone. Flag ambiguous inclusivity for confirmation. Present independent choices without numbered sequence.
+
 ## Interface review
 
 Follow one real task from entry to outcome, interruption, exit, and recovery. Inspect the complete flow when it exists, not only the most polished frame.
@@ -145,6 +149,10 @@ Read the work at its intended encounter: passerby, phone preview, social crop, p
 - Check the smallest mark, credit, code, date, location, and protected area at output size, realistic thumbnail, and relevant crop. Distinguish an on-screen reduction from a physical proof. A successful code decode from a file does not prove scanning distance in a venue.
 - For a series, test every selected piece alone. Repeat an anchor only when it helps the series; do not add a second strip, frame, sticker, or index just because the first one exists.
 
+## Compare typography with evidence
+
+When typography choices are open, inspect actual specimens using available font tools or supplied references. Compare candidates on the actual title and body at intended sizes, including accents and coverage. Record source links and verify licensing. If evidence or access is missing, mark the recommendation provisional and ask for examples or preferences. Never imply a comparison was performed without inspecting it.
+
 ## Observable motion review
 
 Use motion checks only when the selected file exposes a prototype transition, keyframe timeline, animated component, or rendered sequence. A still frame can establish hierarchy, not pacing.
@@ -152,6 +160,7 @@ Use motion checks only when the selected file exposes a prototype transition, ke
 - Watch once at normal speed before scrubbing. State what the viewer should understand at each cut, entrance, hold, and handoff.
 - Map the incoming cue, attention point, usable reading hold, and transition out. Keep a recurring wipe, cut, or refrain only when it maintains spatial continuity or establishes a deliberate idea.
 - Let a gesture finish. Try holding one layer steady when background, headline, and date move together. Remove automatic zooms, bounces, word cascades, and constant drift when they compete with the message.
+- For simultaneous elements, subtract the latest first fully readable frame from the earliest obstruction frame, then divide once by the frame rate. If the obstruction is at or before the latest arrival, common exposure is zero. This interval cannot exceed any individual exposure. Verify actual readability with playback.
 - Measure the actual exposure of the complete invitation, not only the total shot length. Record the first frame where the full message is visible, the first frame where it is obscured or leaves reach, and interruptions between them. Use the file's actual constant frame rate or presentation timestamps when available.
 - Check the longest continuous reading opportunity, final hold, silent pass, alternate crop, reduced-motion intention, and loop boundary when relevant. Report a timeline estimate, rendered playback, and viewer test as different evidence types.
 - Do not claim readability, accessibility, or comprehension from frame counts alone.
