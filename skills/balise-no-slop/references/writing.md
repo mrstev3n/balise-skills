@@ -1,5 +1,12 @@
 # Writing in French and English
 
+
+For an audit of prices presented as steps, also read interface.md before answering. Keep stated conditions exact and present independent options without numbering.
+
+## Preserve precise conditions
+
+Keep each price, unit, time and condition exactly as supported. A stated return time such as “return at 18:00” does not establish “before 18:00”, a deadline, a grace period or a time zone. In an audit, report an ambiguity as a question rather than silently deciding it. In comparisons, keep all options and their conditions associated, and distinguish exclusive choices from sequential steps.
+
 ## Decide whether the edit needs a separate note
 
 Look inside the source quotation or code first. Preserve it exactly. A request to keep a quote verbatim applies to the quote, even when the surrounding request is only about grammar. Apply an output restriction to the whole reply only if the user explicitly asks for the text alone, no commentary or a strict format.

@@ -7,11 +7,11 @@ description: Draft, edit or audit prose in French and English, including quick g
 
 ## Select the requested work before opening references
 
-Choose by the requested decision, regardless of the input format. Read only the selected guides. Do not preload the reference directory.
+For an audit of prices presented as steps, first read references/interface.md. Compare the options without numbering them or changing stated terms. Choose by the requested decision, regardless of the input format. Read only the selected guides. Do not preload the reference directory.
 
 - **Motion**: open [Motion](references/motion.md) for film, animation, storyboards, transitions, pauses, caption exposure or reading time. A written brief, a transcript and on-screen words are inputs. For timing alone, use this one guide and continue at Visual work. Measure common exposure from the latest arrival to the earliest obstruction. State what playback must confirm.
 - **Still image**: open [Graphic composition](references/graphics.md) for poster hierarchy, reading distance, composition or layout, including descriptions of an affiche or flyer.
-- **Web and interface**: open [Interface](references/interface.md) for landing pages, web typography, section order, heading treatments and page composition even without controls or interaction. Also use it for controls, states or navigation. Distinguish missing feedback from optional features.
+- **Web and interface**: open [Interface](references/interface.md) for landing pages, web typography, section order, heading treatments, pricing comparisons on a page and page composition even without controls or interaction. Also use it for controls, states or navigation. Distinguish missing feedback from optional features.
 - **Language**: open [Writing](references/writing.md) for drafting, revising or auditing the wording itself. For prose alone, stop before Visual work.
 
 Combine guides only for distinct requested decisions. For example, evaluating a title card's duration uses Motion alone. Evaluating its duration and rewriting its title uses Motion and Writing. Rewriting a subtitle without reviewing its timing uses Writing alone. Skip ordinary answers and unrelated technical tasks.

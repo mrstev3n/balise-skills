@@ -1,5 +1,8 @@
 # Graphic composition
 
+
+For an audit of prices presented as steps, also read interface.md before answering. Keep stated conditions exact and present independent options without numbering.
+
 ## Review the whole composition
 
 For a broad revision, inspect the silhouette at reduced size, then read the full piece at its intended scale. Trace the eye from the main subject through supporting information to the response expected of the reader. Check whether repeated frames, labels or image crops obscure that order across the series. Resolve conflicts in scale, placement and wording together. Keep expressive density or deliberate repetition when it makes the piece recognizable and legible.

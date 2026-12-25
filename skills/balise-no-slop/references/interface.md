@@ -1,5 +1,9 @@
 # Interface
 
+## Compare verified terms
+
+For rate comparisons, preserve the exact return times and conditions in the source. Do not convert a stated time into “before” or “by” without evidence. Flag ambiguous inclusivity for confirmation. Preserve real options, costs and restrictions when replacing a false sequence with a comparison.
+
 ## Landing pages, section hierarchy and typography
 
 Apply these checks during creation, audit and correction, including static pages. Respect the scope. In a wording-only edit, flag a structural problem separately if needed and leave the structure intact. In an audit, identify the affected section, evidence and remedy without changing files.
