@@ -5,8 +5,8 @@
     "id": "balise",
     "name": "Balise Skills",
     "description": "Un catalogue francophone et multidomaine de skills portables.",
-    "release": "0.12.0",
-    "updatedAt": "2026-12-25"
+    "release": "0.13.0",
+    "updatedAt": "2026-12-29"
   },
   "categories": [
     {
@@ -574,8 +574,8 @@
     },
     {
       "id": "balise-no-slop",
-      "version": "0.4.0",
-      "updatedAt": "2026-12-25",
+      "version": "0.5.0",
+      "updatedAt": "2026-12-29",
       "path": "skills/balise-no-slop",
       "summary": "Draft, edit and audit French and English prose while preserving voice and facts. Review interfaces, graphic compositions and motion for clarity and readability.",
       "category": "design",

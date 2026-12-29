@@ -16,6 +16,10 @@ An entrance can introduce a speaker, a moving line can connect cause and effect,
 
 Let a gesture finish. If the background, headline and date start moving together, try holding one layer steady. Contrast a burst with a pause. A dense passage can express excitement. Protect a quieter interval for information people must retain. A beat alone rarely justifies a transition.
 
+## Preserve perceptual continuity
+
+When motion explains displacement, reordering, transformation or progress, preserve an identifiable anchor that makes the relation between states, origin and destination followable at normal speed, including the return when reversible. For progress, keep a stable reference and make advancement understandable. Preserve intentional expressive breaks outside that explanatory purpose. Do not add ornament for continuity. Watch at normal speed and distinguish observed playback from a prediction.
+
 ## Measure what can actually be read
 
 Record the first frame with the complete message visible and the first frame where it is obscured, moves out of reach or starts to disappear. Divide the difference by the actual constant frame rate, or use presentation timestamps for variable rates. Count interruptions. Report the longest continuous opportunity as well as the sum. A title visible for most of a shot can still be interrupted every few frames.

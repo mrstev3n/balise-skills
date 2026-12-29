@@ -155,6 +155,9 @@ When typography choices are open, inspect actual specimens using available font 
 
 ## Observable motion review
 
+When motion explains displacement, reordering, transformation or progress, preserve an identifiable anchor that makes the relation between states, origin and destination followable at normal speed, including the return when reversible. For progress, keep a stable reference and make advancement understandable. Preserve intentional expressive breaks outside that explanatory purpose. Do not add ornament for continuity. Watch at normal speed and distinguish observed playback from a prediction.
+
+
 Use motion checks only when the selected file exposes a prototype transition, keyframe timeline, animated component, or rendered sequence. A still frame can establish hierarchy, not pacing.
 
 - Watch once at normal speed before scrubbing. State what the viewer should understand at each cut, entrance, hold, and handoff.
